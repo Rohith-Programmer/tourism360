@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build files
+build/
+dist/
+coverage/
+
+# Environment variables
+.env*
+!.env.example
+
+# Cache
+.gmp_cache/
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# Private credentials
+*serviceAccount*.json
+*private-key*
